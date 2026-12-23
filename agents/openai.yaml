@@ -1,0 +1,4 @@
+interface:
+  display_name: "Live2D 风格 Meme 手书"
+  short_description: "制作卡点手书，支持小麦、露娜和疾风三套固定画风与 Q 版收尾"
+  default_prompt: "用 $live2d-meme 按疾风的固定画风做《撤离一把我就睡》，保留七连败和 Q 版收尾。"

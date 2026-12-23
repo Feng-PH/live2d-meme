@@ -1,0 +1,18 @@
+# This repository is the tool. Keep art, sound and client projects elsewhere.
+*
+!/.gitignore
+!/.gitattributes
+!/agents/
+!/agents/openai.yaml
+!/assets/
+!/assets/timeline.json
+!/assets/preview.gif
+!/references/
+!/references/*.md
+!/scripts/
+!/scripts/*.cjs
+!/package.json
+!/package-lock.json
+!/README.md
+!/SKILL.md
+!/assets/cast.json

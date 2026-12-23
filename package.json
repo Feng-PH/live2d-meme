@@ -1,0 +1,19 @@
+{
+  "name": "live2d-meme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Layered 2D meme animation and frame-accurate reaction timing for Codex",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node scripts/demo.cjs",
+    "render": "node scripts/render.cjs",
+    "inspect": "node scripts/inspect.cjs",
+    "cast": "node scripts/cast.cjs"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "1.2.1",
+    "@ffmpeg-installer/ffmpeg": "1.1.0"
+  }
+}
